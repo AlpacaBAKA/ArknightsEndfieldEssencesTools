@@ -39,6 +39,7 @@ export const SkillsTag=[
     {id:12, name:'切骨'},
     {id:13, name:'迸发'},
     {id:14, name:'粉碎'},
+    {id:15, name:'不息'},
 ]
 
 export const weapons=[
@@ -67,6 +68,8 @@ export const weapons=[
     {id:1021, name:'点心时刻',type:'单手剑',rank:5,attribute:AttributeTag[2],secondary:SecondaryTag[12],skills:SkillsTag[10]},
     {id:1022, name:'唤月',type:'单手剑',rank:6,attribute:AttributeTag[3],secondary:SecondaryTag[1],skills:SkillsTag[8]},
     {id:1023, name:'聚合工业',type:'单手剑',rank:6,attribute:AttributeTag[3],secondary:SecondaryTag[6],skills:SkillsTag[13]},
+    {id:1024, name:'赤红道标',type:'单手剑',rank:6,attribute:AttributeTag[4],secondary:SecondaryTag[1],skills:SkillsTag[2]},
+    {id:1025, name:'烛光',type:'单手剑',rank:6,attribute:AttributeTag[4],secondary:SecondaryTag[5],skills:SkillsTag[15]},
 
     //双手剑
     {id:2001, name:'达尔霍夫',type:'双手剑',rank:3,attribute:AttributeTag[5],secondary:SecondaryTag[0],skills:SkillsTag[1]},
@@ -117,6 +120,8 @@ export const weapons=[
     {id:4011, name:'望乡',type:'手铳',rank:6,attribute:AttributeTag[1],secondary:SecondaryTag[7],skills:SkillsTag[2]},
     {id:4012, name:'落草',type:'手铳',rank:6,attribute:AttributeTag[1],secondary:SecondaryTag[1],skills:SkillsTag[13]},
     {id:4013, name:'明日之星',type:'手铳',rank:5,attribute:AttributeTag[2],secondary:SecondaryTag[11],skills:SkillsTag[1]},
+    {id:4014, name:'惊雷',type:'手铳',rank:6,attribute:AttributeTag[3],secondary:SecondaryTag[11],skills:SkillsTag[7]},
+    {id:4015, name:'辉光',type:'手铳',rank:6,attribute:AttributeTag[1],secondary:SecondaryTag[11],skills:SkillsTag[7]},
 
     //施术单元
     {id:5001, name:'吉米尼12',type:'施术单元',rank:3,attribute:AttributeTag[5],secondary:SecondaryTag[0],skills:SkillsTag[1]},
@@ -238,9 +243,9 @@ export const getProductsByCategory = (category) => {
   return products.filter(p => p.category === category)
 }
 
-export const recommendedWeaponIds = [3014, 3015, 4013, 2015, 1022, 1019]//武器搜索框
+export const recommendedWeaponIds = [1024, 1025, 4014, 4015]//武器搜索框
 
-//export const predictWeaponIds = [4013, 3014, 3015]//前瞻武器
+export const predictWeaponIds = [1024, 1025, 4014, 4015]//前瞻武器
 export const StoreWeaponIds = [3014, 1019, 2015, 1022]//寻访武器
 export const operatorWeaponIds = [3014, 4013]//干员专武
 export const passWeaponIds = [3015]//通行证
